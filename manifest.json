@@ -102,6 +102,9 @@
       ]
     }
   },
+  "file_acls": {
+    "read": "rows"
+  },
   "file_columns": {
     "segments": { "columns": ["file_id"] }
   },
